@@ -21,7 +21,7 @@ FUNCTION infixToPostfix(infix):
         IF ch is operand: append ch to postfix
         IF ch is '(': push to stack
         IF ch is ')': 
-            WHILE http://stack.top != '(':
+            WHILE stack.top != '(':
                 pop stack to postfix
             pop '(' from stack
         IF ch is operator:
